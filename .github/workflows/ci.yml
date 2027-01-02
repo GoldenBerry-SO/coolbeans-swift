@@ -21,7 +21,7 @@ jobs:
   apple:
     # The Keychain and IOKit shims compile only here, so Linux alone would let them rot.
     name: Build for macOS and iOS
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
       - name: Build for macOS
